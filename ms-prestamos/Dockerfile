@@ -14,7 +14,7 @@ RUN npm install
 COPY . .
 
 # 6. Exponemos el puerto por el que se comunica nuestro microservicio
-EXPOSE 3000
+EXPOSE 3001
 
 # 7. El comando final que se ejecutará cuando el contenedor se encienda
 CMD ["node", "app.js"]
